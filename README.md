@@ -1,7 +1,7 @@
 <!-- readme-standard: 2026-11-02 -->
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="EntheoCommunity brand-assets: a three-sided form draws itself in wine, one side for each empty shelf.">
+<img src="assets/banner.svg" width="100%" alt="EntheoCommunity brand-assets: a three-sided form draws itself in the community's wine red; the shelf for Entheo Community's own mark.">
 
 # EntheoCommunity: brand-assets
 
