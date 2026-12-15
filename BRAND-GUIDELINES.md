@@ -4,21 +4,25 @@
 
 ## The marks
 
-There are none here yet. This repository holds no logo, no photograph and no artwork of Entheo Community's, so there is nothing to guide the use of.
-
-If Entheo Community ever brings a name, a logo or a picture, this page will say how it may be used, in Entheo Community's own words.
+Entheo Community's own mark is in `logo/`: the mark alone (`entheo-community-mark-1671.png`, square, the best quality
+the community's own site serves) and the mark beside its name (`entheo-community-lockup-1280x348.png`). Both are
+copied byte for byte from [entheo.community](https://www.entheo.community/); where each came from is in
+[`PROVENANCE.md`](PROVENANCE.md). How they may be used is the community's to say, in its own words, and this page will
+say it when it does. Until then, the plain rules below keep it safe.
 
 ## <img src="assets/icons/circle-check.svg" width="20" height="20" alt=""> What is true today
 
 - The name **EntheoCommunity** is the name of this home on GitHub. Use it to say where a page lives, and for nothing more.
-- The banners and the wine on these pages are the lab's placeholders. They are not a logo and not a brand colour.
+- Use the mark as it is: never redraw, recolour, stretch, crop into or add to it.
+- The colours on these pages are read from the community's own site and mark (`README.md` says which). The banners are
+  the lab's drawings, not marks.
 - Nothing here says that Entheo Community endorses, sponsors or is part of anything.
 
 ## <img src="assets/icons/triangle-alert.svg" width="20" height="20" alt=""> Please don't
 
-- Treat a placeholder banner as a logo, or make one in its place.
+- Treat a banner as a logo, or make a new mark in the community's place.
 - Add a picture, a name or a phrase here for Entheo Community. What goes on these shelves is Entheo Community's to bring.
-- Suggest that this home speaks for Entheo Community. It does not, yet.
+- Suggest that this home speaks for Entheo Community. It is offered as a gift, and not yet answered.
 
 ## Questions
 

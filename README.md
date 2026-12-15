@@ -9,7 +9,7 @@
 
 ![Holds](https://img.shields.io/badge/Holds-nothing_yet-853943?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-kept_ready-721212?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--11--23-a0201c?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--15-a0201c?style=flat-square)
 ![For](https://img.shields.io/badge/For-Entheo_Community-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** EntheoCommunity › `brand-assets` · public · `main` is the working branch
@@ -21,9 +21,9 @@
 
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
-1. <img src="assets/icons/sprout.svg" width="16" height="16" alt=""> **What this is.** A place being kept. It holds no logo, no photograph and no artwork of Entheo Community's. The shelves are empty on purpose.
+1. <img src="assets/icons/sprout.svg" width="16" height="16" alt=""> **What this is.** The shelf for Entheo Community's own mark, exactly as its own site serves it, with where each file came from (`PROVENANCE.md`), and its site's colours. All rights are the community's.
 2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Entheo Community. It asks for nothing.
-3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Nothing. The first step is a conversation, and it has not happened yet.
+3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Nothing. The home is offered and not yet answered; the community decides what stays here.
 
 ## <img src="assets/icons/list-checks.svg" width="24" height="24" alt=""> What's here
 
@@ -35,26 +35,34 @@ brand-assets/
 ├── LICENSE                ← what the licences cover, and what stays outside them
 ├── PROVENANCE.md          ← each file, where it came from and when
 ├── PUBLIC-LANE-MEDIA.txt  ← the folders a person approved for pictures: none yet
-├── logo/                  ← empty
+├── logo/                  ← Entheo Community's own mark and lockup, from its own site
 ├── photos/                ← empty
 ├── art/                   ← empty
 ├── banner/                ← one banner the lab drew, a placeholder
 └── assets/                ← this page's own banner and icons
 ```
 
-The only pictures here are two banners the lab's script drew and the icons on these pages. None of them is Entheo Community's, and none is a logo.
+The community's own mark is in `logo/`, exactly as its own site serves it, with where each file came from in
+[`PROVENANCE.md`](PROVENANCE.md). The other pictures here are two banners the lab's script drew and the icons on these
+pages: none of those is a logo.
 
-## <img src="assets/icons/heart.svg" width="24" height="24" alt=""> What arrives will be Entheo Community's
+## <img src="assets/icons/heart.svg" width="24" height="24" alt=""> What is here is Entheo Community's
 
-Anything Entheo Community ever places here is Entheo Community's alone. It sits outside this repository's licences, and nobody may reuse it without Entheo Community's word ([`LICENSE`](LICENSE)). When a file arrives, [`PROVENANCE.md`](PROVENANCE.md) lists it with where it came from and when. A helper never decides what is shown in public: a person does, in [`PUBLIC-LANE-MEDIA.txt`](PUBLIC-LANE-MEDIA.txt).
+The mark, and anything Entheo Community ever places here, is Entheo Community's alone. It sits outside this repository's licences, and nobody may reuse it without Entheo Community's word ([`LICENSE`](LICENSE)). When a file arrives, [`PROVENANCE.md`](PROVENANCE.md) lists it with where it came from and when. A helper never decides what is shown in public: a person does, in [`PUBLIC-LANE-MEDIA.txt`](PUBLIC-LANE-MEDIA.txt).
 
 ## <img src="assets/icons/shapes.svg" width="24" height="24" alt=""> The colour on these pages
 
-These pages wear a wine the lab chose, so the home has a colour while it waits: `853943`, `721212`, `a0201c`, `f0ffeb`. It is not a brand colour and it decides nothing. It can change in an afternoon.
+These pages wear the community's own colours, measured on 2026-12-15 from its own home page and mark: the page's wine
+`853943`, the oxblood of the mark's ring `721212`, the brick red of its lettering `a0201c`, and the page's mint
+`f0ffeb`; on a dark ground, the page's dusty rose `d4bfbf` and near-white `f9f9f9`. The mark's own leaf green, `548442`,
+stays in the mark. They are read from what the site shows, not from anything the community has said about its colours,
+and they change in an afternoon if it says otherwise.
 
 ## <img src="assets/icons/key-round.svg" width="24" height="24" alt=""> Who keeps it
 
-Christopher W (@drasticstatic) is the second owner, with his helpers Alfred (Claude Code) and Littlebird. That is a spare key, so the place never depends on one person.
+Christopher W (@drasticstatic), a member of Entheo Community, set it up, with his helpers Alfred (Claude Code) and
+Littlebird. Today he is the only owner; an owner's seat is kept for the community, and once the community holds it he
+stays on as a spare key only if it wants him to.
 
 ## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
 

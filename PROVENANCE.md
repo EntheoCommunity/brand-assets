@@ -1,11 +1,11 @@
 # <img src="assets/icons/fingerprint.svg" width="28" height="28" alt=""> Provenance: where every file came from
 
-![Of Entheo Community's](https://img.shields.io/badge/Of_Entheo_Community%27s-nothing_yet-853943?style=flat-square)
+![Of Entheo Community's](https://img.shields.io/badge/Of_Entheo_Community%27s-its_mark,_from_its_own_site-853943?style=flat-square)
 ![Drawn](https://img.shields.io/badge/Drawn_by_the_lab-2_banners-721212?style=flat-square)
-![Read](https://img.shields.io/badge/Read_in-2026--11--23-a0201c?style=flat-square)
+![Read](https://img.shields.io/badge/Read_in-2026--12--15-a0201c?style=flat-square)
 ![For](https://img.shields.io/badge/For-Entheo_Community_and_the_helpers-64748b?style=flat-square)
 
-**Nothing of Entheo Community's is in this repository.** No logo, no photograph and no artwork has been copied in from anywhere. This page lists every picture that is here, and it will list each file that arrives with where it came from and when.
+**Entheo Community's own mark is here, from its own site.** This page lists every picture that is here, with where it came from and when. **All rights in the mark are Entheo Community's.**
 
 ## <img src="assets/icons/list-checks.svg" width="24" height="24" alt=""> What is here today
 
@@ -14,12 +14,15 @@
 | <img src="assets/icons/shapes.svg" width="16" height="16" alt=""> | `assets/banner.svg` | this repository's front-door banner: a three-sided form | drawn by the lab's script, `make-banner.py` in `drasticstatic/my-template` | 2026-11-23 |
 | <img src="assets/icons/shapes.svg" width="16" height="16" alt=""> | `banner/banner.svg` | a placeholder banner with the home's name: thin threads leave one point | drawn by the same script | 2026-11-23 |
 | <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> | `assets/icons/` | the icons on these pages | Lucide (ISC), copied from the lab's template and recoloured | 2026-11-23 |
+| <img src="assets/icons/heart.svg" width="16" height="16" alt=""> | `logo/entheo-community-mark-1671.png` | **Entheo Community's mark**, alone, 1671 × 1671, transparent ground; the best quality its site serves, and the one for the organisation's picture | the community's own home page, <https://www.entheo.community/>: its tab icon (`<link rel="icon">`), copied byte for byte | 2026-12-15 |
+| <img src="assets/icons/heart.svg" width="16" height="16" alt=""> | `logo/entheo-community-mark-header-1664x1671.png` | **Entheo Community's mark**, alone, 1664 × 1671 | the same page: the picture beside its name in the header, and its share picture | 2026-12-15 |
+| <img src="assets/icons/heart.svg" width="16" height="16" alt=""> | `logo/entheo-community-lockup-1280x348.png` | **Entheo Community's mark beside its name**, 1280 × 348 | the same page: the picture under its header | 2026-12-15 |
 
 ## <img src="assets/icons/sprout.svg" width="24" height="24" alt=""> The shelves
 
 | Folder | Holds |
 |---|---|
-| `logo/` | nothing |
+| `logo/` | Entheo Community's own mark and lockup (above) |
 | `photos/` | nothing |
 | `art/` | nothing |
 
@@ -27,4 +30,5 @@
 
 A helper adds one row for it: the file's name, what it shows, where it came from, who provided it and the date. The file keeps its bytes as they were unless the row says otherwise. A picture is shown in public only after a person approves its folder in [`PUBLIC-LANE-MEDIA.txt`](PUBLIC-LANE-MEDIA.txt).
 
-<sub>Nothing here is held back, because nothing has been received.</sub>
+<sub>The page's own image addresses are Google Sites' render-time links and can change; the community's home page is the
+place to find the current ones. Nothing was redrawn, retouched or recoloured.</sub>
