@@ -1,7 +1,7 @@
 <!-- readme-standard: 2026-11-02 -->
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="EntheoCommunity brand-assets: a three-sided form draws itself in the community's wine red; the shelf for Entheo Community's own mark.">
+<img src="assets/banner.svg" width="100%" alt="EntheoCommunity brand-assets: a three-sided form draws itself in the community's leaf green and wine; the shelf for Entheo Community's own mark.">
 
 # EntheoCommunity: brand-assets
 
@@ -9,7 +9,7 @@
 
 ![Holds](https://img.shields.io/badge/Holds-the_community's_own_mark-853943?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-offered,_not_yet_answered-721212?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--12--15-a0201c?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--15-384820?style=flat-square)
 ![For](https://img.shields.io/badge/For-Entheo_Community-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** EntheoCommunity › `brand-assets` · public · `main` is the working branch
