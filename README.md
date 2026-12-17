@@ -5,10 +5,10 @@
 
 # EntheoCommunity: brand-assets
 
-*Three empty shelves, kept for a logo, photographs and artwork that are Entheo Community's to bring, or not.*
+*Entheo Community's own mark, exactly as its own site serves it, with where each file came from. All rights are the community's.*
 
-![Holds](https://img.shields.io/badge/Holds-nothing_yet-853943?style=flat-square)
-![Status](https://img.shields.io/badge/Status-kept_ready-721212?style=flat-square)
+![Holds](https://img.shields.io/badge/Holds-the_community's_own_mark-853943?style=flat-square)
+![Status](https://img.shields.io/badge/Status-offered,_not_yet_answered-721212?style=flat-square)
 ![Changed](https://img.shields.io/badge/Changed-2026--12--15-a0201c?style=flat-square)
 ![For](https://img.shields.io/badge/For-Entheo_Community-64748b?style=flat-square)
 
@@ -30,15 +30,15 @@
 ```
 brand-assets/
 ├── README.md              ← you are here
-├── BRAND-GUIDELINES.md    ← there are no marks yet, so there is no guidance yet
-├── TRADEMARKS.md          ← no mark is claimed
+├── BRAND-GUIDELINES.md    ← plain rules for the mark, until the community gives its own
+├── TRADEMARKS.md          ← the name and the mark are the community's
 ├── LICENSE                ← what the licences cover, and what stays outside them
 ├── PROVENANCE.md          ← each file, where it came from and when
-├── PUBLIC-LANE-MEDIA.txt  ← the folders a person approved for pictures: none yet
+├── PUBLIC-LANE-MEDIA.txt  ← the folders a person approved for pictures: logo/
 ├── logo/                  ← Entheo Community's own mark and lockup, from its own site
 ├── photos/                ← empty
 ├── art/                   ← empty
-├── banner/                ← one banner the lab drew, a placeholder
+├── banner/                ← one banner the lab drew, in the community's colours
 └── assets/                ← this page's own banner and icons
 ```
 

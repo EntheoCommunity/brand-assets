@@ -12,7 +12,7 @@
 | | File | What it is | Where it came from | When |
 |---|---|---|---|---|
 | <img src="assets/icons/shapes.svg" width="16" height="16" alt=""> | `assets/banner.svg` | this repository's front-door banner: a three-sided form | drawn by the lab's script, `make-banner.py` in `drasticstatic/my-template` | 2026-11-23 |
-| <img src="assets/icons/shapes.svg" width="16" height="16" alt=""> | `banner/banner.svg` | a placeholder banner with the home's name: thin threads leave one point | drawn by the same script | 2026-11-23 |
+| <img src="assets/icons/shapes.svg" width="16" height="16" alt=""> | `banner/banner.svg` | a banner with the home's name, in the community's colours: thin threads leave one point | drawn by the same script | 2026-11-23 |
 | <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> | `assets/icons/` | the icons on these pages | Lucide (ISC), copied from the lab's template and recoloured | 2026-11-23 |
 | <img src="assets/icons/heart.svg" width="16" height="16" alt=""> | `logo/entheo-community-mark-1671.png` | **Entheo Community's mark**, alone, 1671 × 1671, transparent ground; the best quality its site serves, and the one for the organisation's picture | the community's own home page, <https://www.entheo.community/>: its tab icon (`<link rel="icon">`), copied byte for byte | 2026-12-15 |
 | <img src="assets/icons/heart.svg" width="16" height="16" alt=""> | `logo/entheo-community-mark-header-1664x1671.png` | **Entheo Community's mark**, alone, 1664 × 1671 | the same page: the picture beside its name in the header, and its share picture | 2026-12-15 |
