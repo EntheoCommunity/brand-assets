@@ -2,7 +2,7 @@
 
 ![Of Entheo Community's](https://img.shields.io/badge/Of_Entheo_Community%27s-its_mark,_from_its_own_site-853943?style=flat-square)
 ![Drawn](https://img.shields.io/badge/Drawn_by_the_lab-2_banners-721212?style=flat-square)
-![Read](https://img.shields.io/badge/Read_in-2026--12--15-a0201c?style=flat-square)
+![Read](https://img.shields.io/badge/Read_in-2026--12--15-384820?style=flat-square)
 ![For](https://img.shields.io/badge/For-Entheo_Community_and_the_helpers-64748b?style=flat-square)
 
 **Entheo Community's own mark is here, from its own site.** This page lists every picture that is here, with where it came from and when. **All rights in the mark are Entheo Community's.**
@@ -12,7 +12,7 @@
 | | File | What it is | Where it came from | When |
 |---|---|---|---|---|
 | <img src="assets/icons/shapes.svg" width="16" height="16" alt=""> | `assets/banner.svg` | this repository's front-door banner: a three-sided form | drawn by the lab's script, `make-banner.py` in `drasticstatic/my-template` | 2026-11-23 |
-| <img src="assets/icons/shapes.svg" width="16" height="16" alt=""> | `banner/banner.svg` | a placeholder banner with the home's name: thin threads leave one point | drawn by the same script | 2026-11-23 |
+| <img src="assets/icons/shapes.svg" width="16" height="16" alt=""> | `banner/banner.svg` | a banner with the home's name, in the community's colours: thin threads leave one point | drawn by the same script | 2026-11-23 |
 | <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> | `assets/icons/` | the icons on these pages | Lucide (ISC), copied from the lab's template and recoloured | 2026-11-23 |
 | <img src="assets/icons/heart.svg" width="16" height="16" alt=""> | `logo/entheo-community-mark-1671.png` | **Entheo Community's mark**, alone, 1671 × 1671, transparent ground; the best quality its site serves, and the one for the organisation's picture | the community's own home page, <https://www.entheo.community/>: its tab icon (`<link rel="icon">`), copied byte for byte | 2026-12-15 |
 | <img src="assets/icons/heart.svg" width="16" height="16" alt=""> | `logo/entheo-community-mark-header-1664x1671.png` | **Entheo Community's mark**, alone, 1664 × 1671 | the same page: the picture beside its name in the header, and its share picture | 2026-12-15 |
