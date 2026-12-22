@@ -22,7 +22,7 @@ say it when it does. Until then, the plain rules below keep it safe.
 
 - Treat a banner as a logo, or make a new mark in the community's place.
 - Add a picture, a name or a phrase here for Entheo Community. What goes on these shelves is Entheo Community's to bring.
-- Suggest that this home speaks for Entheo Community. It is offered as a gift, and not yet answered.
+- Suggest that this home speaks for Entheo Community. A member set it up, and nothing here speaks for the community.
 
 ## Questions
 

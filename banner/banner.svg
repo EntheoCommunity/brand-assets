@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
   <title id="t">EntheoCommunity</title>
-  <desc id="d">A home on GitHub, offered as a gift. The picture: thin threads leave one point and find each other: 7 reach out, and each one meets its neighbour on the way. With reduced motion, the finished picture shows at once.</desc>
+  <desc id="d">A home on GitHub, set up by a member. The picture: thin threads leave one point and find each other: 7 reach out, and each one meets its neighbour on the way. With reduced motion, the finished picture shows at once.</desc>
   <style>
     /* Motion only for readers who have not asked for less. Outside this block everything is in its finished state. */
     @media (prefers-reduced-motion: no-preference) {
@@ -61,6 +61,6 @@
     <circle class="breathe" cx="1106.0" cy="131.0" r="14" fill="#9d6169"/>
     <circle cx="1106.0" cy="131.0" r="5.5" fill="#f0ffeb"/>
     <rect x="0.0" y="248" width="300.5" height="12" fill="#384820"/><rect x="300.0" y="248" width="300.5" height="12" fill="#548442"/><rect x="600.0" y="248" width="300.5" height="12" fill="#853943"/><rect x="900.0" y="248" width="300.5" height="12" fill="#f0ffeb"/>
-    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><text x="56" y="72.0" fill="#ae7c83" font-size="15" font-weight="700" letter-spacing=".6">A beginning</text><text x="56" y="137.6" fill="#f0ffeb" font-size="60" font-weight="700" letter-spacing="-.5">EntheoCommunity</text><text x="56" y="181.4" fill="#d2e0ce" font-size="23">A home on GitHub, offered as a gift.</text></g>
+    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><text x="56" y="72.0" fill="#ae7c83" font-size="15" font-weight="700" letter-spacing=".6">A beginning</text><text x="56" y="137.6" fill="#f0ffeb" font-size="60" font-weight="700" letter-spacing="-.5">EntheoCommunity</text><text x="56" y="181.4" fill="#d2e0ce" font-size="23">A home on GitHub, set up by a member.</text></g>
   </g>
 </svg>

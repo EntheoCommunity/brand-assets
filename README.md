@@ -23,7 +23,7 @@
 
 1. <img src="assets/icons/sprout.svg" width="16" height="16" alt=""> **What this is.** The shelf for Entheo Community's own mark, exactly as its own site serves it, with where each file came from (`PROVENANCE.md`), and its site's colours. All rights are the community's.
 2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Entheo Community. It asks for nothing.
-3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Nothing. The home is offered and not yet answered; the community decides what stays here.
+3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Nothing. A member set the home up; the community decides what stays here.
 
 ## <img src="assets/icons/list-checks.svg" width="24" height="24" alt=""> What's here
 
