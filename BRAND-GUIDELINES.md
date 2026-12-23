@@ -10,6 +10,10 @@ copied byte for byte from [entheo.community](https://www.entheo.community/); whe
 [`PROVENANCE.md`](PROVENANCE.md). How they may be used is the community's to say, in its own words, and this page will
 say it when it does. Until then, the plain rules below keep it safe.
 
+**Entheo Alliance's lockup** (`entheo-alliance-lockup-1045x337.png`: six green hands around a red monogram, beside the
+name) is kept in `logo/` too, exactly as the community shared it on Dec 20, 2026. No page of this home uses it yet. The
+same rule holds: never redrawn, recoloured or cropped, and the community decides where it goes.
+
 ## <img src="assets/icons/circle-check.svg" width="20" height="20" alt=""> What is true today
 
 - The name **EntheoCommunity** is the name of this home on GitHub. Use it to say where a page lives, and for nothing more.

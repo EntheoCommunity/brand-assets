@@ -17,6 +17,7 @@
 | <img src="assets/icons/heart.svg" width="16" height="16" alt=""> | `logo/entheo-community-mark-1671.png` | **Entheo Community's mark**, alone, 1671 × 1671, transparent ground; the best quality its site serves, and the one for the organisation's picture | the community's own home page, <https://www.entheo.community/>: its tab icon (`<link rel="icon">`), copied byte for byte | 2026-12-15 |
 | <img src="assets/icons/heart.svg" width="16" height="16" alt=""> | `logo/entheo-community-mark-header-1664x1671.png` | **Entheo Community's mark**, alone, 1664 × 1671 | the same page: the picture beside its name in the header, and its share picture | 2026-12-15 |
 | <img src="assets/icons/heart.svg" width="16" height="16" alt=""> | `logo/entheo-community-lockup-1280x348.png` | **Entheo Community's mark beside its name**, 1280 × 348 | the same page: the picture under its header | 2026-12-15 |
+| <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> | `logo/entheo-alliance-lockup-1045x337.png` | **Entheo Alliance's mark beside its name**: six green hands around a red monogram, 1045 × 337 | a document the community's organiser shared with Christopher W; the name "Entheo Alliance" is on the community's own privacy page (`entheo.community/about/privacy-terms`) | 2026-12-20 |
 
 ## <img src="assets/icons/sprout.svg" width="24" height="24" alt=""> The shelves
 
