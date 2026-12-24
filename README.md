@@ -36,6 +36,7 @@ brand-assets/
 ├── PROVENANCE.md          ← each file, where it came from and when
 ├── PUBLIC-LANE-MEDIA.txt  ← the folders a person approved for pictures: logo/
 ├── logo/                  ← Entheo Community's own mark and lockup, from its own site; Entheo Alliance's lockup, as shared
+│   └── clear/             ← the community's mark in three small sizes, on a clear ground
 ├── photos/                ← empty
 ├── art/                   ← empty
 ├── banner/                ← one banner the lab drew, in the community's colours
