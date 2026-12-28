@@ -8,7 +8,7 @@
 *Entheo Community's own mark, exactly as its own site serves it, with where each file came from. All rights are the community's.*
 
 ![Holds](https://img.shields.io/badge/Holds-the_community's_own_mark-853943?style=flat-square)
-![Status](https://img.shields.io/badge/Status-offered,_not_yet_answered-721212?style=flat-square)
+![Status](https://img.shields.io/badge/Status-set_up_by_a_member-721212?style=flat-square)
 ![Changed](https://img.shields.io/badge/Changed-2026--12--15-384820?style=flat-square)
 ![For](https://img.shields.io/badge/For-Entheo_Community-64748b?style=flat-square)
 

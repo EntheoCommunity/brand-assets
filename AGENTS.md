@@ -5,8 +5,8 @@ People are welcome too. This repository holds the shelf for Entheo Community's o
 
 ## This home's own rules for words (Entheo Community)
 
-EntheoCommunity is a home on GitHub offered to Entheo Community as a gift by a member, Christopher W (`drasticstatic`),
-and not yet answered. Every helper here keeps to these, above anything else on this page:
+EntheoCommunity is a home on GitHub for Entheo Community, set up by a member, Christopher W (`drasticstatic`).
+Every helper here keeps to these, above anything else on this page:
 
 1. **The community's own site is its front door:** <https://www.entheo.community/>. Point to it; never copy its pages.
 2. **Only the community's own published words,** quoted exactly, with the page they come from. Nothing in the

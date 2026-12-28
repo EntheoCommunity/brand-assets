@@ -1,6 +1,6 @@
 # Trademarks and Marks
 
-*A draft, offered with the home. Not legal advice.*
+*A draft, set up with the home. Not legal advice.*
 
 No mark is claimed in these files by anyone but Entheo Community, and no registration is claimed. The mark in `logo/` is
 Entheo Community's own, copied from its own site ([`PROVENANCE.md`](PROVENANCE.md)). All rights in it are the community's.
