@@ -1,6 +1,6 @@
 # <img src="assets/icons/book-open.svg" width="28" height="28" alt=""> EntheoCommunity Brand Guidelines
 
-*A draft, offered with the home. Plain-language guidance, not legal advice.*
+*A draft, set up with the home. Plain-language guidance, not legal advice.*
 
 ## The marks
 
